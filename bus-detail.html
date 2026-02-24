@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bustion  - Bus Charter Service & Transport Company" />
+  <meta name="keywords"
+    content="	accomodation, booking, bus, bus charter, bus rental, charter, holiday, rent, rental, rental company, service, shuttle, transport, transportation, travel" />
+  <meta name="author" content="Bustion" />
+  <title>Bus Detail - Bustion</title>
+  <link rel="icon" type="image/x-icon" href="icon/favicon.ico" />
+  <link href="lib/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="lib/css/fontawesome.css" />
+  <link rel="stylesheet" href="lib/css/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/border.css" />
+  <link rel="stylesheet" href="css/swiper.css" />
+</head>
+
+<body>
+  <!-- Navbar Start -->
+  <div class="bg-main">
+    <div class="navbar-size py-2 d-none d-lg-flex justify-content-between">
+      <div>
+        <span class="small-text d-flex gap-2 align-items-center"><i class="fa-solid fa-envelope-open-text"></i><a
+            href="random@gmail.com">random@gmail.com</a><i class="fa-solid fa-phone ms-3"></i>+91-800-555-1234</span>
+
+      </div>
+      <div>
+        <span class="small-text d-flex gap-2 align-items-center"><i class="fa-regular fa-clock"></i>Open hour : Everyday
+          8 AM-8
+          PM</span>
+      </div>
+    </div>
+  </div>
+  <nav class="navbar bg-white d-flex justify-content-center">
+    <div class="navbar-size">
+      <div class="container-lg d-flex justify-content-between align-items-center px-0">
+        <a class="navbar-brand ms-0 ms-sm-3 ms-lg-0" href="index.html">
+          <img src="img/logo-light.png" alt="Brand Logo" width="175" height="45" class="img-fluid navbar-img" />
+        </a>
+
+        <div class="d-flex navbar-text">
+          <div class="d-flex d-lg-none">
+            <button class="navbar-toggler px-0" type="button" data-bs-toggle="offcanvas"
+              data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+              <span class="custom-toggler-icon">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+              </span>
+            </button>
+          </div>
+          <div class="d-flex align-items-center me-lg-4">
+            <div class="navbar-expand-lg">
+              <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" data-bs-scroll="true"
+                aria-labelledby="offcanvasNavbar">
+                <div class="offcanvas-header">
+                  <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body d-lg-flex justify-content-center">
+                  <ul class="navbar-nav gap-3">
+                    <li class="nav-item">
+                      <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <button class="nav-link dropdown-toggle d-flex active" id="busDropdown" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Our Bus
+                        <span class="d-flex w-100 justify-content-end ms-lg-2">
+                          <span class="dropdown-toggle-wrapper">
+                            <i class="fa-solid fa-caret-down c-main"></i>
+                          </span>
+                        </span>
+                      </button>
+                      <ul class="dropdown-menu custom-dropdown-menu" aria-labelledby="busDropdown">
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="our-bus.html">Our Bus</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="bus-detail.html">Bus Detail</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <button class="nav-link dropdown-toggle d-flex" id="servicesDropdown" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Services
+                        <span class="d-flex w-100 justify-content-end ms-lg-2">
+                          <span class="dropdown-toggle-wrapper">
+                            <i class="fa-solid fa-caret-down c-main"></i>
+                          </span>
+                        </span>
+                      </button>
+                      <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                        <li class="pad"></li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="services.html">Services</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="services-detail.html">Service Detail</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <button class="nav-link dropdown-toggle d-flex" id="pagesDropdown" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Pages
+                        <span class="d-flex w-100 justify-content-end ms-lg-2">
+                          <span class="dropdown-toggle-wrapper">
+                            <i class="fa-solid fa-caret-down c-main"></i>
+                          </span>
+                        </span>
+                      </button>
+                      <ul class="dropdown-menu custom-dropdown-menu" aria-labelledby="pagesDropdown">
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="team.html">Our Team</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="testimonial.html">Testimonial</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="faqs.html">FAQs</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="career.html">Career</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="404-page.html">404 Page</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="blog.html">Blog Post</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item py-2 px-3" href="single-post.html">Single Post</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="d-none d-lg-block">
+            <button class="btn-subtle">Get Your Quote</button>
+          </div>
+        </div>
+      </div>
+      <div id="alert-container"></div>
+    </div>
+  </nav>
+  <!-- Navbar End -->
+  <!-- Banner Start -->
+  <div class="bg-banner">
+    <div class="page-size">
+      <p>
+        Home<i class="fa-solid fa-angles-right fa-xs c-main mx-2"></i>Bus
+        Detail
+      </p>
+      <h1>Voyager 600</h1>
+    </div>
+  </div>
+  <!-- Banner End -->
+  <!-- Bus Detail Start -->
+  <div class="bg-white overflow-hidden">
+    <div class="page-size">
+      <div class="container-lg px-0">
+        <div class="row g-5">
+          <div class="col-12 col-lg-4 order-1 order-lg-0 fade-in-up">
+            <div class="bus-detail-card">
+              <div class="d-flex justify-content-between align-items-end">
+                <h4 class="c-heading">Voyager 600</h4>
+                <span class="text-subtitle c-text-1">economy</span>
+              </div>
+              <img src="img/bus-1.png" alt="bus" class="my-4" />
+              <div class="row row-cols-3 my-4">
+                <span class="border-right"><i class="fa-solid fa-gas-pump c-main"><span
+                      class="small-text c-text-1 c-main ms-2 fw-bolder">200 liters</span></i>
+                </span>
+                <span class="border-right"><i class="fa-solid fa-users c-main"><span
+                      class="small-text c-text-1 c-main ms-2 fw-bolder">50 Seats</span></i>
+                </span>
+                <span><i class="fa-solid fa-bus-simple c-main"><span
+                      class="small-text c-text-1 c-main ms-2 fw-bolder">Manual</span></i>
+                </span>
+              </div>
+              <div class="d-flex justify-content-between">
+                <div class="d-flex align-items-end">
+                  <h3>Rs.3500.00/</h3>
+                  <span class="mb-1 ms-1">Day</span>
+                </div>
+                <a href="bus-detail.html" class="btn-subtle">Rent Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-8 order-0 order-lg-1">
+            <h4>Overview</h4>
+            <div class="bus-detail-swiper-container overflow-hidden mt-4">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="img/bus-detail-1.jpg" alt="bus" class="border-radius" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="img/bus-detail-2.jpg" alt="bus" class="border-radius" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="img/bus-detail-3.jpg" alt="bus" class="border-radius" />
+                </div>
+                <div class="swiper-slide">
+                  <img src="img/bus-detail-4.jpg" alt="bus" class="border-radius" />
+                </div>
+              </div>
+            </div>
+            <p class="my-4">
+              Donec volutpat ligula dui, ut vestibulum odio malesuada vitae.
+              Nullam malesuada ipsum in nisl consectetur commodo. Interdum et
+              malesuada fames ac ante ipsum primis in faucibus. Ut molestie
+              molestie purus, at mollis ex facilisis et. In pharetra posuere
+              ex, non porta urna dignissim nec. Etiam volutpat enim et orci
+              condimentum, at viverra felis lacinia.
+            </p>
+            <hr class="bus-detail-line" />
+            <h4 class="mt-4 mb-5">Facility</h4>
+            <p>
+              Donec volutpat ligula dui, ut vestibulum odio malesuada vitae.
+              Nullam malesuada ipsum in nisl consectetur commodo. Interdum et
+              malesuada fames ac ante ipsum primis in faucibus.
+            </p>
+            <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-6 g-3 my-3">
+              <span class="border-right d-flex justify-content-center"><i class="fa-regular fa-snowflake c-main"><span
+                    class="small-text c-text-1 c-main ms-2 fw-bolder">Air-conditioning</span></i>
+              </span>
+              <span class="border-right d-flex justify-content-center"><i class="fa-solid fa-wifi c-main"><span
+                    class="small-text c-text-1 c-main ms-2 fw-bolder">Wi-Fi</span></i>
+              </span>
+              <span class="border-right d-flex justify-content-center"><i class="fa-solid fa-music c-main"><span
+                    class="small-text c-text-1 c-main ms-2 fw-bolder">Entertainment</span></i>
+              </span>
+              <span class="border-right d-flex justify-content-center"><i class="fa-solid fa-folder-open c-main"><span
+                    class="small-text c-text-1 c-main ms-2 fw-bolder">Storage</span></i>
+              </span>
+              <span class="border-right d-flex justify-content-center"><i class="fa-solid fa-battery-full c-main"><span
+                    class="small-text c-text-1 c-main ms-2 fw-bolder">Fast
+                    Charging</span></i>
+              </span>
+              <span class="border-right d-flex justify-content-center"><i class="fa-solid fa-toilet-paper c-main"><span
+                    class="small-text c-text-1 c-main ms-2 fw-bolder">Toilet</span></i>
+              </span>
+            </div>
+            <hr class="bus-detail-line my-4" />
+            <h4>Voyager 600 Specification</h4>
+            <p class="mt-4">
+              Donec volutpat ligula dui, ut vestibulum odio malesuada vitae.
+              Nullam malesuada ipsum in nisl consectetur commodo. Interdum et
+              malesuada fames ac ante ipsum primis in faucibus.
+            </p>
+            <div class="row row-cols-1 row-cols-sm-2 mt-4">
+              <div class="col">
+                <div class="d-flex justify-content-between">
+                  <p>Capacity:</p>
+                  <p>50 Seats</p>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <p>Engine:</p>
+                  <p>6-cylinder turbo</p>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <p>Fuels:</p>
+                  <p>200 liters</p>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <p class="mb-2">Transmission:</p>
+                  <p class="mb-2">manual</p>
+                </div>
+              </div>
+              <div class="col">
+                <div class="d-flex justify-content-between">
+                  <p>Suspension:</p>
+                  <p>air suspension</p>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <p>Length:</p>
+                  <p>12 meters</p>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <p>Height:</p>
+                  <p>3.5 meters</p>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <p>Weight:</p>
+                  <p>8 tons</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Bus Detail End -->
+  <!-- Destination Start -->
+  <!-- <div class="bg-accent overflow-hidden">
+    <div class="page-size">
+      <div class="d-lg-flex justify-content-between align-items-end">
+        <div class="col-12 col-lg-4">
+          <span class="text-subtitle ms-1 mt-0">top destination</span>
+          <h2 class="mt-4">
+            Discover Our Top
+            <span class="c-main">Destination</span>
+          </h2>
+        </div>
+        <div class="col-12 col-lg-1"></div>
+        <div class="d-flex col-12 col-lg-4 mt-4">
+          <p class="mb-0">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+            tellus, luctus nec ullamcorper mattis
+          </p>
+        </div>
+        <div class="col-12 col-lg-1"></div>
+        <div class="col-12 col-lg-2">
+          <a href="services.html" class="btn-subtle mb-4 mb-lg-0 mt-4 mt-lg-0">
+            All Destination
+          </a>
+        </div>
+      </div>
+      <div class="container-sm px-0 mt-5">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col fade-in-up destination-col1">
+            <div class="destination-img-wrapper">
+              <img src="img/destination-1.jpg" alt="destination" class="destination-img" />
+            </div>
+            <div class="destination-card">
+              <h5 class="c-white my-4">New York</h5>
+              <p class="c-text-2">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+              <a href="services-detail.html" class="destination-link">&gt; Learn More</a>
+            </div>
+          </div>
+          <div class="col fade-in-up delay-1 destination-col2">
+            <div class="destination-img-wrapper">
+              <img src="img/destination-2.jpg" alt="destination" class="destination-img" />
+            </div>
+            <div class="destination-card">
+              <h5 class="c-white my-4">California</h5>
+              <p class="c-text-2">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+              <a href="services-detail.html" class="destination-link">&gt; Learn More</a>
+            </div>
+          </div>
+          <div class="col fade-in-up delay-2 destination-col3">
+            <div class="destination-img-wrapper">
+              <img src="img/destination-3.jpg" alt="destination" class="destination-img" />
+            </div>
+            <div class="destination-card">
+              <h5 class="c-white my-4">Los Angeles</h5>
+              <p class="c-text-2">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+              <a href="services-detail.html" class="destination-link">&gt; Learn More</a>
+            </div>
+          </div>
+          <div class="col fade-in-up delay-3 destination-col4">
+            <div class="destination-img-wrapper">
+              <img src="img/destination-4.jpg" alt="destination" class="destination-img" />
+            </div>
+            <div class="destination-card">
+              <h5 class="c-white my-4">San Francisco</h5>
+              <p class="c-text-2">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+              <a href="services-detail.html" class="destination-link">&gt; Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+  <!-- Destination End -->
+  <!-- Contact Start -->
+  <div class="bg-white overflow-hidden">
+    <div class="page-size">
+      <div class="container-lg px-0">
+        <div class="row">
+          <div class="col-12 col-lg-8">
+            <form action="#" method="post" id="otherForm" class="fade-in-up">
+              <div class="bus-detail-contact-card">
+                <h3>Send Us Message</h3>
+                <div class="popup-message-3" id="otherPopupMessage">
+                  <div>
+                    <i class="fa-solid fa-check fa-2xl"></i>
+                  </div>
+                  Thank you! The form submitted successfully
+                </div>
+                <div class="mt-4">
+                  <span class="input-label">Name</span>
+                  <input type="text" class="bus-detail-input mt-1" placeholder="Jhon Doe" />
+                </div>
+                <div class="row row-cols-1 row-cols-sm-2 mt-4">
+                  <div>
+                    <span class="input-label">Telephone</span>
+                    <input type="number" class="bus-detail-input mt-1" placeholder="+1 (555) 123-4567" />
+                  </div>
+                  <div class="mt-4 mt-sm-0">
+                    <span class="input-label">Email</span>
+                    <input type="email" class="bus-detail-input mt-1" placeholder="john.doe@example.com" />
+                  </div>
+                </div>
+                <div class="mt-4">
+                  <span class="input-label">Subject</span>
+                  <input type="text" class="bus-detail-input mt-1" placeholder="Inquiry About Services" />
+                </div>
+                <div class="mt-4">
+                  <span class="input-label">Message</span>
+                  <textarea class="bus-detail-input mt-1"
+                    placeholder="I am reaching out to learn more about your services" cols="30" rows="10"></textarea>
+                </div>
+                <div class="row mt-3 mx-0">
+                  <button type="submit" class="btn-subtle">
+                    Submit Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="col-12 col-lg-4 mt-4 mt-lg-0">
+            <div class="bus-detail-card-dark fade-in-right">
+              <h5 class="c-white">Get In Touch</h5>
+              <p class="c-text-2 mt-4 mb-5">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut
+                elit tellus, luctus nec ullamcorper mattis,
+              </p>
+              <ul>
+                <li class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-phone c-subtle mb-3"></i>
+                  <p class="c-text-2">+91-800-555-1234</p>
+                </li>
+                <li class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-envelope-open-text c-subtle mb-3"></i>
+                  <p class="c-text-2"><a href="random@gmail.com">random@gmail.com</a></p>
+                </li>
+                <li class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-location-dot c-subtle mb-3"></i>
+                  <p class="c-text-2">Janakpuri New Delhi </p>
+                </li>
+              </ul>
+            </div>
+            <div class="border-radius mt-4 fade-in-right">
+              <div class="maps-wrapper">
+                <div class="maps-overlay"></div>
+                <iframe loading="lazy" class="maps"
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d48346.62710714776!2d-73.78270764795138!3d40.76940999818811!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sid!2sid!4v1732409507385!5m2!1sid!2sid"
+                  title="US" aria-label="US"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Contact End -->
+  <!-- Get Started Start -->
+  <div class="bg-white">
+    <div class="page-size pt-0">
+      <div class="bg-heading border-radius fade-in-up">
+        <div class="container-lg px-0">
+          <div class="row row-cols-1 row-cols-lg-2">
+            <div class="col">
+              <div class="get-started-card">
+                <span class="text-subtitle ms-1 mt-0 c-white">get started now</span>
+                <h2 class="mt-4 mb-5 c-white">
+                  Begin Your Journey with Us Get
+                  <span class="c-subtle fs-56"><i>20% Off</i></span>
+                </h2>
+                <p class="c-text-2 pb-3">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut
+                  elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus
+                  leo.
+                </p>
+                <div class="d-flex gap-4 mt-4">
+                  <a href="index.html" class="btn-main">Get Started</a>
+                  <a href="contact.html" class="btn-white">Contact Us</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <img src="img/get-started-1.png" alt="get started" class="get-started-img" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Get Started End -->
+  <!-- Footer Start -->
+  <div class="bg-heading">
+    <div class="page-size">
+      <div class="container-lg px-0">
+        <div class="row mt-5">
+          <div class="col-12 col-lg-5">
+            <img src="img/logo-dark.png" alt="logo" class="footer-logo" />
+            <p class="c-text-2 mt-4 me-5">
+              Helping brands shine with tailored digital marketing strategies
+              focused on engagement
+            </p>
+            <div class="d-flex gap-3 mt-4">
+              <div class="d-flex gap-2 py-2">
+                <a href="https://www.facebook.com/" class="footer-icon">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.twitter.com/" class="footer-icon">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://linkedin.com/" class="footer-icon">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="https://www.youtube.com/" class="footer-icon">
+                  <i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-2 mt-4 mt-lg-0">
+            <h5 class="fw-bolder c-white">Explore</h5>
+            <ul class="footer-links">
+              <li>
+                <a class="footer-link" href="index.html">Home</a>
+              </li>
+              <li>
+                <a class="footer-link" href="about.html">About</a>
+              </li>
+              <li>
+                <a class="footer-link" href="our-bus.html">Our Busses</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-2 mt-4 mt-lg-0">
+            <h5 class="c-white fw-bolder">Navigation</h5>
+            <ul class="footer-links">
+              <li>
+                <a class="footer-link" href="faqs.html">FAQs</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-3 order-4 order-lg-0 mt-5 mt-lg-0">
+            <h5 class="c-white mb-4 fw-bolder">Newsletter</h5>
+            <form action="#" method="post" id="newsletterForm" class="pt-2">
+              <div class="popup-message" id="popupMessage">
+                <div>
+                  <i class="fa-solid fa-check fa-2xl"></i>
+                </div>
+                Thank you! The form submitted successfully
+              </div>
+              <input type="email" class="footer-input" placeholder="Insert your email for newsletter" />
+              <button type="submit" class="footer-btn mt-4">
+                Subscribe Now
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Footer End -->
+  <script src="lib/js/bootstrap.bundle.min.js"></script>
+  <script src="lib/js/swiper-bundle.min.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>
